@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🖐️ HoloGesture-3D
+# HoloGesture-3D
 ### **Real-Time Hand Landmark Detection & Gesture Tracking with OpenCV and MediaPipe**
 
 [![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org)
@@ -15,7 +15,7 @@
 
 ---
 
-## 📌 Studi Kasus Rekayasa (Case Study)
+## Studi Kasus Rekayasa (Case Study)
 
 ### 1. Masalah (The Problem)
 Antarmuka komputasi modern semakin bergerak ke arah interaksi spasial 3D dan teknologi nirsentuh (*touchless interfaces*). Namun, tantangan utama dalam implementasinya meliputi:
@@ -41,13 +41,13 @@ Antarmuka komputasi modern semakin bergerak ke arah interaksi spasial 3D dan tek
 ---
 
 ### 3. Hasil & Dampak (Results & Impact)
-- ⚡ **Real-Time Performance**: Menghasilkan pemrosesan lancar pada 30+ FPS pada resolusi 720p/1080p menggunakan CPU standar laptop.
-- 🎯 **Presisi Tinggi**: Deteksi titik ujung jari (*fingertip landmarks*) yang akurat untuk pemetaan gestur navigasi ke depan (seperti pinch-to-zoom, swipe, rotasi objek 3D).
-- 💰 **Zero Hardware Cost**: Bekerja langsung menggunakan kamera webcam bawaan laptop tanpa hardware tambahan.
+- **Real-Time Performance**: Menghasilkan pemrosesan lancar pada 30+ FPS pada resolusi 720p/1080p menggunakan CPU standar laptop.
+- **Presisi Tinggi**: Deteksi titik ujung jari (*fingertip landmarks*) yang akurat untuk pemetaan gestur navigasi ke depan (seperti pinch-to-zoom, swipe, rotasi objek 3D).
+- **Zero Hardware Cost**: Bekerja langsung menggunakan kamera webcam bawaan laptop tanpa hardware tambahan.
 
 ---
 
-## 🛠️ Arsitektur & Teknologi
+## Arsitektur & Teknologi
 
 | Komponen | Teknologi | Keterangan |
 | :--- | :--- | :--- |
@@ -57,7 +57,7 @@ Antarmuka komputasi modern semakin bergerak ke arah interaksi spasial 3D dan tek
 
 ---
 
-## 💻 Panduan Instalasi & Cara Menjalankan
+## Panduan Instalasi & Cara Menjalankan
 
 ### Prasyarat
 - Python >= 3.9
@@ -95,14 +95,14 @@ Antarmuka komputasi modern semakin bergerak ke arah interaksi spasial 3D dan tek
 
 ---
 
-## 🔒 Keamanan & Kebijakan Data
+## Keamanan & Kebijakan Data
 
 - **Local Video Processing**: Seluruh pemrosesan video dilakukan secara lokal pada memori perangkat Anda. Tidak ada frame gambar atau data webcam yang dikirim ke server luar.
 - **Zero API Secrets**: Tidak ada kunci API atau kredensial rahasia yang disimpan dalam repositori.
 
 ---
 
-## 👨‍💻 Kontributor & Lisensi
+## Kontributor & Lisensi
 
 - Dikembangkan oleh **[Nugua](https://github.com/nuguaaa)**.
 - Mahasiswa D3 Rekayasa Perangkat Lunak Aplikasi (RPLA), **Telkom University**.
